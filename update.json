@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
+  "versionCode": 29,
+  "versionName": "3.8",
   "apkUrl": "https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk",
-  "notes": "أول نسخة منشورة على مستودعها المستقل، مع بطاقة تحديث ومربع تحميل بالنسبة داخل البرنامج.",
+  "notes": "التاريخان والولاية تحت اسم المسجد بخط أكبر قليلًا، والشريط المتحرك أكبر قليلًا.",
   "apkSize": 530359,
-  "apkSha256": "83c7236d5ccaa7940711a5da1819c95fddfe0190341df07e77d12424375b300f"
+  "apkSha256": "5e4c91b84754b7ccd7ecb6a0903a9abf32c8a74c214e2babad4fc8abc9dba427"
 }
