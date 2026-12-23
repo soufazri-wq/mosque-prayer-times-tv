@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.14",
+  "versionCode": 36,
+  "versionName": "3.15",
   "apkUrl": "https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk",
-  "notes": "خمسون ذكرًا في الشريط، عشرة خاصة بكل صلاة بحسب الوقت.",
+  "notes": "شاشة خاصة بالجمعة بعد الأذان، ومدتها تُضبط من الإعدادات.",
   "apkSize": 546743,
-  "apkSha256": "2be14a178c68a049939b46d5c963d6b779bda2569f3c1a0442044b2f4c584434"
+  "apkSha256": "351cc5752d294e0fbcdb197a9dad59ae6e60769bedd413b2d549fd826cf29106"
 }
