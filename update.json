@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "3.13",
+  "versionCode": 35,
+  "versionName": "3.14",
   "apkUrl": "https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk",
-  "notes": "زر الإعدادات موجود دائمًا، وعدّاد الإقامة في منتصف الشاشة تمامًا.",
-  "apkSize": 542647,
-  "apkSha256": "b1ac0fa43fdf053f7f8b73a5111e853de9db1848403898d222934ced42ada34b"
+  "notes": "خمسون ذكرًا في الشريط، عشرة خاصة بكل صلاة بحسب الوقت.",
+  "apkSize": 546743,
+  "apkSha256": "2be14a178c68a049939b46d5c963d6b779bda2569f3c1a0442044b2f4c584434"
 }
