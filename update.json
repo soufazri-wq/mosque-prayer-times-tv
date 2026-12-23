@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.11",
+  "versionCode": 33,
+  "versionName": "3.12",
   "apkUrl": "https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk",
-  "notes": "زر القائمة ثابت في مكانه دائمًا، وسطر الولاية تحت اسم المسجد يتبع اختيارك.",
+  "notes": "«الأذان» أكبر، هواتف 40 ثانية ثم ساعة ضخمة، وإعدادات بأقسام أوضح.",
   "apkSize": 542647,
-  "apkSha256": "37c440b0862d11032ac7bbb1d523680a061268f1dbfd1cc02e8353343c09b1d9"
+  "apkSha256": "0d916099eaa789abfe6007e0b7ce646ee19031b745a8cb5c9c315ca65dc04faf"
 }
