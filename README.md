@@ -8,7 +8,7 @@
 
 **[تحميل أحدث نسخة](https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk)**
 
-النسخة الحالية **3.12**. يُثبَّت على شاشة أندرويد TV أو علبة
+النسخة الحالية **3.13**. يُثبَّت على شاشة أندرويد TV أو علبة
 TV Box بأندرويد 5.1 فأحدث، ويُتحكم فيه بالريموت.
 
 ## المزايا
