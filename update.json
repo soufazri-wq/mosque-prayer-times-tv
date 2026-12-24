@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "3.17",
+  "versionCode": 39,
+  "versionName": "3.18",
   "apkUrl": "https://github.com/soufazri-wq/mosque-prayer-times-tv/releases/latest/download/Mosque-Prayer-Times-TV.apk",
-  "notes": "ويدجت الشاشة الرئيسية للهاتف: شاشة التلفاز نفسها مصغّرة.",
-  "apkSize": 572804,
-  "apkSha256": "196ef7fe880a4fc3d72e970c1af139b348a1a1a85ab71ea50f8c03d0340ab831"
+  "notes": "تحديث المحتوى من الداخل: الرزنامة وأذكار الشريط ببطاقة ونسبة دون تثبيت.",
+  "apkSize": 580996,
+  "apkSha256": "9daface270e6b91218371b41f5b1ca70c5c096cff10c11e759ee1e6ddc94d625"
 }
